@@ -1,0 +1,5 @@
+# Deploy the committed static site; keep Jigsaw source and dependencies in the repo.
+[build]
+  base = "build_production"
+  publish = "."
+  command = ""

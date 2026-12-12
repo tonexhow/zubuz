@@ -1,0 +1,46 @@
+/build_local/
+/cache/
+/node_modules/
+/vendor/
+/.idea/
+/.vscode/
+npm-debug.log
+hot
+
+# Optional ignores
+# /build_staging/
+# /build_production/
+# /source/assets/build/
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local development builds
+/build_local/
+/build_staging/
+
+# Cache and logs
+*.log
+.cache/
+.temp/
+.tmp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Archives
+*.zip
+*.rar
+*.7z
